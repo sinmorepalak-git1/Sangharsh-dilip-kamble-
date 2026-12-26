@@ -984,6 +984,10 @@ a {
   gap: 20px;
 }
 
+.interests-grid > .interest-card:nth-child(3):last-child {
+  grid-column: 1 / -1;
+}
+
 .skill-card {
   min-height: 271px;
   padding: 24px;

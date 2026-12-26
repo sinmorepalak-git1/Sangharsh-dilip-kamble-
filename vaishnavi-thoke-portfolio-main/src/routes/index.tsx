@@ -580,7 +580,7 @@ function Index() {
               </p>
             </div>
             <div
-              className={`programs-grid${student.launchpads.length === 2 ? " programs-grid--two" : ""}`}
+              className={`programs-grid${student.launchpads.length === 2 || student.launchpads.length === 4 ? " programs-grid--two" : ""}`}
             >
               {student.launchpads.map((program, idx) => {
                 const ProgramIcon = getIcon(program.icon, Sparkles);
@@ -633,7 +633,7 @@ function Index() {
               </p>
             </div>
             <div
-              className={`programs-grid${student.certifications.length === 2 ? " programs-grid--two" : ""}`}
+              className={`programs-grid${student.certifications.length === 2 || student.certifications.length === 4 ? " programs-grid--two" : ""}`}
             >
               {student.certifications.map((cert, idx) => {
                 const CertIcon = getIcon(cert.icon, Award);
@@ -712,6 +712,12 @@ function Index() {
                   <span>College</span>
                   <strong>{student.college}</strong>
                 </div>
+                {student.location ? (
+                  <div>
+                    <span>Location</span>
+                    <strong>{student.location}</strong>
+                  </div>
+                ) : null}
               </div>
             </div>
             {student.educationWatermark ? (

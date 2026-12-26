@@ -67,6 +67,7 @@ export interface StudentProfile {
   branch: string;
   academicYear: string;
   division: string;
+  location?: string;
   educationWatermark?: string;
 
   socials: SocialLink[];
@@ -182,101 +183,110 @@ export interface StudentProfile {
 }
 
 export const student: StudentProfile = {
-  fullName: "Pallavi Jaiswal",
-  displayName: "Pallavi Jaiswal",
-  brandName: "Pallavi",
-  initials: "PJ",
-  email: "jaiswalpallavi338@gmail.com",
-  phone: "+91 7054048404",
-  whatsappNumber: "917054048404",
-  college: "G.H. Raisoni University, Amravati",
-  collegeShort: "",
+  fullName: "Sangharsh Dilip Kamble",
+  displayName: "Sangharsh Kamble",
+  brandName: "Sangharsh",
+  initials: "SK",
+  email: "sangharshkamble961@gmail.com",
+  phone: "+91 8390082036",
+  whatsappNumber: "918390082036",
+  college: "JD College of Engineering and Management, Nagpur",
+  collegeShort: "JDCOEM",
   degree: "Bachelor of Technology",
   degreeShort: "B.Tech",
   branch: "",
-  academicYear: "Fourth Year",
-  division: "B",
-  educationWatermark: "04",
+  academicYear: "First Year",
+  division: "",
+  location: "Nagpur",
+  educationWatermark: "01",
 
-  // Replace these placeholder URLs with the student's actual social profile URLs.
-  socials: [
-    { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "Linkedin" },
-    { label: "Instagram", href: "https://www.instagram.com/", icon: "Instagram" },
-  ],
+  // Add social profile URLs here when available.
+  socials: [],
 
   hero: {
     eyebrow: "Welcome to my portfolio",
     greeting: "Hi, I'm",
-    nameFirst: "Pallavi",
-    nameHighlight: "Jaiswal",
+    nameFirst: "Sangharsh Dilip",
+    nameHighlight: "Kamble",
     roles: [
+      "Creative Thinker",
+      "Visual Design Enthusiast",
       "Digital Marketing Enthusiast",
-      "Content Creator",
-      "Social Media Enthusiast",
-      "Creative Professional",
+      "Technology Explorer",
     ],
     description:
-      "I'm Pallavi Jaiswal, a fourth-year B.Tech student at G.H. Raisoni University, Amravati. I'm passionate about digital marketing and social media content creation. I enjoy exploring creative ideas, developing marketing skills, and creating engaging digital experiences.",
+      "I'm Sangharsh Dilip Kamble, a first-year B.Tech student at JD College of Engineering and Management, Nagpur. I'm interested in creative design, technology, finance, and digital marketing. I enjoy exploring new ideas, developing practical skills, and continuously learning to improve myself.",
     primaryCtaLabel: "Explore My Skills",
     secondaryCtaLabel: "Let's Connect",
     codeTag: "< creating />",
     chipLabel: "B.TECH STUDENT",
     topCard: {
       title: "Creative mindset",
-      subtitle: "Exploring digital trends daily",
+      subtitle: "Design, tech & continuous learning",
       icon: "Sparkles",
     },
     bottomCard: {
       title: "Focused on",
-      subtitle: "Marketing · Content Creation",
+      subtitle: "Visual Design · Marketing · Tech",
       icon: "Compass",
     },
+    metaText: "First Year B.Tech · JDCOEM, Nagpur",
   },
 
   about: {
     eyebrow: "A little about me",
     headingLine1: "Creativity Meets",
-    headingHighlight: "Digital Innovation",
+    headingHighlight: "Continuous Learning",
     description:
-      "I'm currently pursuing my fourth year of B.Tech at G.H. Raisoni University, Amravati. I have a strong interest in digital marketing and social media content creation. I enjoy exploring digital trends, developing creative strategies, and continuously learning new skills.",
+      "I'm a first-year B.Tech student at JD College of Engineering and Management, Nagpur (JDCOEM) with a strong interest in creativity, visual design, technology, finance, and digital marketing. I enjoy exploring new ideas, building practical skills, and continuously learning to grow both creatively and technically.",
     educationKicker: "Where I am now",
-    focusKicker: "What drives me",
-    focusTitle: "Digital Marketing & Content",
-    focusMain: "Creative Professional",
+    focusKicker: "Personal goal",
+    focusTitle: "Visual Design Launchpad",
+    focusMain: "Building Creative & Practical Skills",
     focusCopy:
-      "Exploring digital trends, creative strategies, and engaging social media content creation.",
-    quote: "Great digital experiences begin with curiosity, creativity, and clear storytelling.",
+      "I want to develop my creative thinking and practical skills through the Visual Design Launchpad. My aim is to learn new tools, gain hands-on experience, improve my design skills, and build confidence to create professional designs that can help me in my future career.",
+    quote:
+      "Every great design begins with curiosity, creativity, and the willingness to keep learning.",
   },
 
   skillsSection: {
-    eyebrow: "What I focus on",
+    eyebrow: "What I explore",
     headingStart: "Skills &",
     headingHighlight: "Interests.",
     description:
-      "Areas I actively explore across digital marketing and social media content creation.",
+      "Areas I actively explore across creative design, business and finance, and technology.",
     footnote: "Core areas of interest and learning — continuously growing with practice.",
   },
 
   skills: [
     {
-      title: "Digital Marketing",
+      title: "Creative Design",
       accent: "violet",
-      icon: "Megaphone",
+      icon: "Palette",
       items: [
-        { label: "Digital Marketing", icon: "TrendingUp" },
-        { label: "Social Media Marketing", icon: "Share2" },
-        { label: "Digital Promotion", icon: "Sparkles" },
+        { label: "Photography", icon: "Camera" },
+        { label: "Fashion Design", icon: "Shirt" },
+        { label: "VFX & Animation", icon: "Film" },
+        { label: "Graphic Design", icon: "PenTool" },
+        { label: "Illustrations and Doodling", icon: "PenLine" },
+        { label: "UI/UX Design", icon: "Layers" },
       ],
     },
     {
-      title: "Content Creation",
+      title: "Business and Finance",
       accent: "cyan",
-      icon: "Video",
+      icon: "TrendingUp",
       items: [
-        { label: "Social Media Content Creation", icon: "Share2" },
-        { label: "Creative Content Ideas", icon: "Lightbulb" },
-        { label: "Digital Storytelling", icon: "PenLine" },
+        { label: "Digital Marketing", icon: "Megaphone" },
+        { label: "Stock Market and Finance", icon: "Landmark" },
+        { label: "Business Analytics", icon: "BarChart3" },
       ],
+    },
+    {
+      title: "Technology",
+      accent: "blue",
+      icon: "ShieldCheck",
+      items: [{ label: "Ethical Hacking", icon: "ShieldCheck" }],
     },
   ],
 
@@ -304,22 +314,34 @@ export const student: StudentProfile = {
     headingStart: "My Learning",
     headingHighlight: "Journey.",
     description:
-      "Focused launchpad programs supporting my growth in digital marketing and content creation.",
+      "Launchpad programs guiding my exploration across AI, digital marketing, finance, and visual design.",
     footnote:
-      "Each program reflects a learning path I am exploring to strengthen my creative and marketing foundation.",
+      "Each program represents a learning path I am exploring to build practical skills and a strong foundation.",
   },
   launchpads: [
+    {
+      title: "AI Mastery Launchpad",
+      category: "Artificial Intelligence",
+      icon: "Brain",
+      accent: "violet",
+    },
     {
       title: "Digital Marketing Launchpad",
       category: "Marketing",
       icon: "Megaphone",
-      accent: "violet",
+      accent: "cyan",
     },
     {
-      title: "Content Creation Launchpad",
-      category: "Media",
-      icon: "Video",
-      accent: "cyan",
+      title: "Financial Analyst Launchpad",
+      category: "Finance",
+      icon: "TrendingUp",
+      accent: "blue",
+    },
+    {
+      title: "Visual Design Launchpad",
+      category: "Design",
+      icon: "Palette",
+      accent: "violet",
     },
   ],
 
@@ -328,15 +350,15 @@ export const student: StudentProfile = {
     headingStart: "Growing with",
     headingHighlight: "every semester.",
     description:
-      "Bachelor of Technology (B.Tech) at G.H. Raisoni University, Amravati. Fourth Year, Division B, combining academic learning with a passion for digital marketing and creative content.",
+      "Bachelor of Technology (B.Tech) at JD College of Engineering and Management, Nagpur (JDCOEM). First Year student building a foundation across creative design, technology, finance, and digital marketing.",
   },
 
   contactSection: {
     eyebrow: "A message starts it",
-    headingStart: "Let's Connect & Create Something",
-    headingHighlight: "Amazing.",
+    headingStart: "Let's Connect & Build Something",
+    headingHighlight: "Meaningful.",
     description:
-      "Have an idea, a collaboration in mind, or want to talk about digital marketing and content creation? I'd love to hear from you.",
+      "Open to internship opportunities, collaborations, and professional connections. Whether you'd like to talk about creative design, technology, digital marketing, or finance — I'd love to hear from you.",
     emailButtonLabel: "Email Me",
     whatsappButtonLabel: "WhatsApp",
     formStep: "01 / SAY HELLO",
@@ -347,20 +369,20 @@ export const student: StudentProfile = {
 
   closing: {
     highlight: "Creativity.",
-    rest: "Strategy. Growth.",
+    rest: "Technology. Growth.",
   },
 
   footer: {
-    tagline: "Crafted with creativity and continuous learning.",
+    tagline: "Built with curiosity, creativity, and continuous learning.",
   },
 
   seo: {
-    title: "Pallavi Jaiswal | Portfolio",
+    title: "Sangharsh Dilip Kamble | Portfolio",
     description:
-      "Meet Pallavi Jaiswal, a Fourth Year B.Tech student at G.H. Raisoni University, Amravati passionate about digital marketing and social media content creation.",
-    ogTitle: "Pallavi Jaiswal | Portfolio",
+      "Meet Sangharsh Dilip Kamble, a First Year B.Tech student at JD College of Engineering and Management, Nagpur (JDCOEM) interested in creative design, technology, finance, and digital marketing.",
+    ogTitle: "Sangharsh Dilip Kamble | Portfolio",
     ogDescription:
-      "Fourth Year B.Tech student at G.H. Raisoni University, Amravati exploring digital marketing and social media content creation.",
+      "First Year B.Tech student at JD College of Engineering and Management, Nagpur (JDCOEM) exploring creative design, technology, finance, and digital marketing.",
   },
 };
 
